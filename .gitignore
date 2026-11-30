@@ -1,0 +1,19 @@
+# 秘密情報（Wi-Fi・A1 のアクセスコード・OTA のパスワード）
+fanctl/secrets.h
+
+# ビルド成果物
+build/
+fanctl/build/
+boardtest/build/
+
+# Bambu Studio の CLI が出す結果
+result.json
+
+# 使わなくなった図・部品（手元にだけ残す）
+old/
+
+# macOS
+.DS_Store
+
+# Claude Code のローカル設定
+.claude/settings.local.json

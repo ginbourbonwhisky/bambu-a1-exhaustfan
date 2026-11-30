@@ -1,0 +1,14 @@
+# arduino-cli のビルド設定。`arduino-cli compile boardtest` でこのプロファイルが使われる。fanctl/sketch.yaml と同じボード設定
+default_profile: xiao
+default_fqbn: esp32:esp32:XIAO_ESP32C3:CDCOnBoot=default,PartitionScheme=min_spiffs
+
+profiles:
+  xiao:
+    fqbn: esp32:esp32:XIAO_ESP32C3:CDCOnBoot=default,PartitionScheme=min_spiffs
+    platforms:
+      - platform: esp32:esp32 (3.3.12)
+        platform_index_url: https://espressif.github.io/arduino-esp32/package_esp32_index.json
+    libraries:
+      - Adafruit ST7735 and ST7789 Library (1.12.0)
+      - Adafruit GFX Library (1.13.0)
+      - Adafruit BusIO (1.17.4)
